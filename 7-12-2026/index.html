@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Registration</title>
+
+   <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+<h2>Student Application</h2>
+
+<form id="form">
+
+<label>Full Name</label>
+<input type="text" placeholder="Enter name" required>
+
+<label>Student ID</label>
+<input type="text" placeholder="Enter ID" required>
+
+<label>Email</label>
+<input type="email" placeholder="Enter email" required>
+
+<label>Gender</label><br>
+<input type="radio" name="gender" value="Male" required> Male
+<input type="radio" name="gender" value="Female"> Female
+<input type="radio" name="gender" value="Other"> Other
+
+<br><br>
+
+<label>Hobbies</label><br>
+<input type="checkbox" value="Reading"> Reading
+<input type="checkbox" value="Drawing"> Drawing
+<input type="checkbox" value="Coding"> Coding
+<input type="checkbox" value="Sports"> Sports
+
+<br><br>
+
+<label>Department</label>
+<select required>
+<option value="">Choose Department</option>
+<option>Computer Science</option>
+<option>Electronics</option>
+<option>Mechanical</option>
+<option>Electrical</option>
+<option>Civil</option>
+</select>
+
+<label>Domain Description</label>
+<textarea rows="4" placeholder="Describe your interested domain" required></textarea>
+
+<button type="submit" class="submit">Submit</button>
+<button type="reset" class="reset">Reset</button>
+
+</form>
+</div>
+   <script src="script.js"></script>
+</body>
+</html>

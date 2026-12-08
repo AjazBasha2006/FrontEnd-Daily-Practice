@@ -1,0 +1,50 @@
+body {
+    background: #e6e6fa;
+    font-family: Arial;
+}
+
+.container {
+    width: 450px;
+    background: white;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+h2 {
+    text-align: center;
+    color: purple;
+}
+
+label {
+    font-weight: bold;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px;
+    border: 1px solid gray;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+input[type="radio"], input[type="checkbox"] {
+    width: auto;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+}
+
+.submit {
+    background: purple;
+}
+
+.reset {
+    background: gray;
+}

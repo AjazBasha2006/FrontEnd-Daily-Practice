@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bulb Control</title>
+</head>
+<body>
+
+    <h1>Bulb Colour Control</h1>
+
+    <img id="bulb"
+    src="https://www.w3schools.com/js/pic_bulboff.gif"
+    width="150">
+
+    <br><br>
+
+    <button onclick="red()">RED</button>
+
+    <button onclick="green()">GREEN</button>
+
+    <button onclick="off()">OFF</button>
+
+    <script>
+
+        function red() {
+            document.getElementById("bulb").src =
+            "https://in.pinterest.com/pin/323414817008867340/";
+        }
+
+        function green() {
+            document.getElementById("bulb").src =
+            "https://cz.pinterest.com/pin/448178600434616060/";
+        }
+
+        function off() {
+            document.getElementById("bulb").src =
+            "https://www.w3schools.com/js/pic_bulboff.gif";
+        }
+
+    </script>
+
+</body>
+</html>
+
+
